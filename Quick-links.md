@@ -1,0 +1,2 @@
+* [Sentry](https://2anki.sentry.io/issues/?groupStatsPeriod=auto&page=0&project=5965064&query=is%3Aunresolved&referrer=issue-list&sort=freq&statsPeriod=7d)
+* [Issues](https://github.com/2anki/2anki.net/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+-author%3Aaalemayhu+)
