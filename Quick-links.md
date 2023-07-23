@@ -1,2 +1,2 @@
-* [Sentry](https://2anki.sentry.io/issues/?groupStatsPeriod=auto&page=0&project=5965064&query=is%3Aunresolved&referrer=issue-list&sort=freq&statsPeriod=7d)
+* [Bugsnag](https://app.bugsnag.com/scanf/2anki-server/errors?filters[event.since]=30d&filters[error.status]=open&sort=last_seen)
 * [User submitted issues](https://github.com/2anki/2anki.net/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+-author%3Aaalemayhu+)
